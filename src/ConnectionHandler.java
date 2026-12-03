@@ -51,12 +51,12 @@ public final class ConnectionHandler {
                                 + "<p><a href=\"/group\">Список музыкальных групп</a></p>"
                                 + "<p><a href=\"/albums\">Альбомы</a></p>", "");  // ← новая ссылка
                 case "/group" -> sendHtml(output, 200, "OK",
-                        "<h1></h1>"
+                        "<h1>Музыкальные группы</h1>"
                                 + "<ul><li>Linkin Park</li><li>Nirvana</li><li>Disturbed" +
                                 "</li><li>Slipknot</li><li>30 Second to Mars</li></ul>"
                                 + "<p><a href=\"/\">На главную</a></p>", "");
                 case "/albums" -> sendHtml(output, 200, "OK",
-                        "<h1></h1>"
+                        "<h1>Альбомы</h1>"
                                 + "<ul><li>Nirvana - In Utero</li><li>Linkin park - Hybrid Theory</li><li>Disturbed - Ten Thousand Fists" +
                                 "</li><li>Slipknot - Iowa</li><li>30 Second To Mars - A Beautiful Lie</li></ul>"
                                 + "<p><a href=\"/\">На главную</a></p>", "");
